@@ -153,3 +153,39 @@ Goal: understand what a computer is made of, how it starts, and how an operating
 - [ ] Fixed a boot or driver issue
 - [ ] Diagnosed a slow PC
 - [ ] Answered all interview questions confidently
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| AC / DC | Alternating Current / Direct Current |
+| BIOS | Basic Input/Output System |
+| BCD | Boot Configuration Data |
+| BSOD | Blue Screen of Death |
+| CMOS | Complementary Metal-Oxide-Semiconductor; in this context, the battery-backed settings memory |
+| CPU | Central Processing Unit |
+| EFI | Extensible Firmware Interface |
+| exFAT | Extended File Allocation Table |
+| FAT32 | File Allocation Table, 32-bit version |
+| GB / TB | Gigabyte / Terabyte |
+| GHz | Gigahertz |
+| GPT | GUID Partition Table (GUID = Globally Unique Identifier) |
+| GPU | Graphics Processing Unit |
+| GRUB | GRand Unified Bootloader |
+| GUI | Graphical User Interface |
+| HDD | Hard Disk Drive |
+| MBR | Master Boot Record |
+| NTFS | New Technology File System |
+| OS | Operating System |
+| POST | Power-On Self-Test |
+| PSU | Power Supply Unit |
+| RAM | Random Access Memory |
+| RHEL | Red Hat Enterprise Linux |
+| ROM | Read-Only Memory |
+| SD | Secure Digital (memory card) |
+| SSD | Solid-State Drive |
+| TPM | Trusted Platform Module |
+| UEFI | Unified Extensible Firmware Interface |
+| USB | Universal Serial Bus |
+| VM | Virtual Machine |
+| XFS | X File System |

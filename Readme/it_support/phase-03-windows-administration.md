@@ -153,3 +153,27 @@ Concepts: cmdlets (Verb-Noun), pipeline `|`, objects (not text), variables `$x`,
 - [ ] Use sfc, DISM, chkdsk
 - [ ] Fix a Safe Mode / startup scenario
 - [ ] Write 5 PowerShell one-liners from memory
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| AD | Active Directory |
+| AD DS | Active Directory Domain Services |
+| ACL | Access Control List |
+| CPU / RAM | Central Processing Unit / Random Access Memory |
+| DISM | Deployment Image Servicing and Management |
+| DNS / DHCP | Domain Name System / Dynamic Host Configuration Protocol |
+| GUI | Graphical User Interface |
+| GPO | Group Policy Object |
+| NTFS | New Technology File System |
+| OS | Operating System |
+| RDP | Remote Desktop Protocol |
+| SFC | System File Checker |
+| SID | Security Identifier |
+| UAC | User Account Control |
+| UNC | Universal Naming Convention (network path format) |
+| UPN | User Principal Name |
+| VHD / VHDX | Virtual Hard Disk / Virtual Hard Disk v2 |
+| WMI / CIM | Windows Management Instrumentation / Common Information Model |
+| WinRM | Windows Remote Management |

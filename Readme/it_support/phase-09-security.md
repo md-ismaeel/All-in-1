@@ -119,3 +119,27 @@ Write a one-page "Suspicious login investigation" runbook and a "Phishing click 
 - [ ] Troubleshoot a firewall block
 - [ ] Explain patching, CVE, and risk
 - [ ] Follow incident handling phases and escalate properly
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| AV | Antivirus |
+| CIA | Confidentiality, Integrity, Availability (security triad) |
+| CVE | Common Vulnerabilities and Exposures |
+| CVSS | Common Vulnerability Scoring System |
+| DLP | Data Loss Prevention |
+| EDR | Endpoint Detection and Response |
+| GDPR | General Data Protection Regulation |
+| IAM | Identity and Access Management |
+| MFA | Multi-Factor Authentication |
+| NIST | National Institute of Standards and Technology |
+| RPO / RTO | Recovery Point Objective / Recovery Time Objective |
+| SIEM | Security Information and Event Management |
+| SIM / SMS | Subscriber Identity Module / Short Message Service |
+| SOC | Security Operations Center |
+| SPF / DKIM / DMARC | Sender Policy Framework / DomainKeys Identified Mail / Domain-based Message Authentication, Reporting, and Conformance |
+| TLS | Transport Layer Security |
+| VPN | Virtual Private Network |
+| WAF | Web Application Firewall |
+| XSS | Cross-Site Scripting |

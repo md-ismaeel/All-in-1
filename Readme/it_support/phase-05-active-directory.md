@@ -152,3 +152,24 @@ Daily tasks:
 - [ ] Fixed trust relationship failure
 - [ ] Investigated an account lockout using event 4740
 - [ ] Explain AD vs Entra ID
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| AD | Active Directory |
+| AD DS | Active Directory Domain Services |
+| ADUC | Active Directory Users and Computers |
+| CN | Common Name (directory object name) |
+| DC | Domain Controller |
+| DFS | Distributed File System |
+| DN | Distinguished Name |
+| DNS | Domain Name System |
+| GPO | Group Policy Object |
+| LDAP | Lightweight Directory Access Protocol |
+| OU | Organizational Unit |
+| RDP | Remote Desktop Protocol |
+| SMB | Server Message Block |
+| SYSVOL | System Volume (shared domain files and policies) |
+| UPN | User Principal Name |
+| FSMO | Flexible Single Master Operations (special domain controller roles) |

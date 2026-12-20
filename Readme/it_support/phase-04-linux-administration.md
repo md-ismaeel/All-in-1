@@ -214,3 +214,30 @@ Document the commands and outputs for each lab in your repo. Write a one-page ru
 - [ ] Diagnose disk full and high CPU/memory
 - [ ] Write and schedule a Bash script
 - [ ] Configure ufw/firewalld
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| APT | Advanced Package Tool |
+| CPU / RAM | Central Processing Unit / Random Access Memory |
+| DNS / DHCP | Domain Name System / Dynamic Host Configuration Protocol |
+| ext4 | Fourth Extended File System |
+| FHS | Filesystem Hierarchy Standard |
+| FQDN | Fully Qualified Domain Name |
+| GNU | GNU's Not Unix (recursive name) |
+| GUI | Graphical User Interface |
+| IP | Internet Protocol |
+| LVM | Logical Volume Manager |
+| NFS | Network File System |
+| NIC | Network Interface Card |
+| NTP | Network Time Protocol |
+| OS | Operating System |
+| PID | Process Identifier |
+| RHEL | Red Hat Enterprise Linux |
+| SSH | Secure Shell |
+| SFTP | SSH File Transfer Protocol |
+| SMB | Server Message Block |
+| SMTP | Simple Mail Transfer Protocol |
+| UFW | Uncomplicated Firewall |
+| XFS | X File System |

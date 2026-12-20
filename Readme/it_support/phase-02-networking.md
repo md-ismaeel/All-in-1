@@ -169,3 +169,39 @@ Checklist: Wi-Fi on? Correct SSID and password? Signal strength? 2.4 GHz (longer
 - [ ] Built a LAN in Packet Tracer
 - [ ] Captured and read Wireshark traffic
 - [ ] Diagnosed DNS and DHCP failures
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| AAAA | DNS record for an IPv6 address |
+| ACK | Acknowledgment (TCP response) |
+| APIPA | Automatic Private IP Addressing |
+| ARP | Address Resolution Protocol |
+| CIDR | Classless Inter-Domain Routing |
+| CNAME | Canonical Name (DNS alias record) |
+| DHCP | Dynamic Host Configuration Protocol |
+| DORA | Discover, Offer, Request, Acknowledge (DHCP address-assignment steps) |
+| DNS | Domain Name System |
+| FTP / SFTP | File Transfer Protocol / SSH File Transfer Protocol |
+| HTTP / HTTPS | Hypertext Transfer Protocol / Hypertext Transfer Protocol Secure |
+| ICMP | Internet Control Message Protocol |
+| IMAP / POP3 / SMTP | Internet Message Access Protocol / Post Office Protocol version 3 / Simple Mail Transfer Protocol |
+| IP / IPv4 / IPv6 | Internet Protocol / version 4 / version 6 |
+| ISP | Internet Service Provider |
+| LAN / WLAN / MAN / WAN | Local Area Network / Wireless Local Area Network / Metropolitan Area Network / Wide Area Network |
+| MAC | Media Access Control (hardware address) |
+| NAT / PAT | Network Address Translation / Port Address Translation |
+| NS / PTR / MX / TXT | DNS name-server / pointer (reverse lookup) / mail-exchange / text record types |
+| OSI | Open Systems Interconnection |
+| RPC | Remote Procedure Call |
+| RDP | Remote Desktop Protocol |
+| SSH | Secure Shell |
+| SSID | Service Set Identifier (Wi-Fi network name) |
+| SYN | Synchronize (TCP connection-start flag) |
+| TCP / UDP | Transmission Control Protocol / User Datagram Protocol |
+| TLD | Top-Level Domain |
+| TLS | Transport Layer Security |
+| TTL | Time To Live |
+| VLAN | Virtual Local Area Network |
+| VPN | Virtual Private Network |

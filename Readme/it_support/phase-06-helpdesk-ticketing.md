@@ -135,3 +135,23 @@ Submit your ticket export or screenshots, one RCA, one KB article, and one chang
 - [ ] Complete a 5-Whys RCA
 - [ ] Use a ticketing tool and remote support tool
 - [ ] Handle a difficult-user conversation calmly
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| CAB | Change Advisory Board |
+| CI | Configuration Item |
+| CMDB | Configuration Management Database |
+| CSAT | Customer Satisfaction Score |
+| FCR | First Contact Resolution |
+| IT | Information Technology |
+| ITIL | Information Technology Infrastructure Library |
+| KPI | Key Performance Indicator |
+| L1 / L2 / L3 | Level 1 / Level 2 / Level 3 support tiers |
+| MTTR | Mean Time to Resolution (sometimes Repair, depending on organization) |
+| RCA | Root Cause Analysis |
+| SLA | Service Level Agreement |
+| SLO | Service Level Objective |
+| SOP | Standard Operating Procedure |
+| VIP | Very Important Person (priority user classification) |

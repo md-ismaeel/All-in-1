@@ -211,3 +211,25 @@ Submit 6 scripts (2 PowerShell, 2 Bash, 2 Python) with sample outputs and screen
 - [ ] Write basic Python with `subprocess`/`shutil`
 - [ ] Scripts include comments and logging
 - [ ] Scripts published on GitHub
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| AD | Active Directory |
+| API | Application Programming Interface |
+| AWS | Amazon Web Services |
+| Bash | Bourne Again SHell |
+| CLI | Command-Line Interface |
+| CPU | Central Processing Unit |
+| CSV | Comma-Separated Values |
+| DNS | Domain Name System |
+| Git | Version-control tool; the name is not officially an acronym |
+| GUI | Graphical User Interface |
+| IP | Internet Protocol |
+| JSON | JavaScript Object Notation |
+| OS | Operating System |
+| OU | Organizational Unit |
+| Python | Named after Monty Python; not an acronym |
+| SSH | Secure Shell |
+| VM | Virtual Machine |

@@ -473,12 +473,19 @@ timingSafeEqual(Buffer.from(a), Buffer.from(b)); // lengths must match
 ## 5.7 `os`
 
 ```js
+// Import the built-in Node.js 'os' module to access operating system details
 import os from "node:os";
+
 console.log(
+  // 1. Returns an array of objects for each logical CPU core; .length gives the total core count (e.g., 8)
   os.cpus().length,
+  // 2. Returns the total amount of system RAM (memory) in bytes (e.g., 17179869184 for 16 GB)
   os.totalmem(),
+  // 3. Returns the amount of currently free/available RAM in bytes (e.g., 6442450944)
   os.freemem(),
+  // 4. Returns the hostname (computer/network name) of the operating system (e.g., "My-Laptop")
   os.hostname(),
+  // 5. Returns the OS platform string (e.g., "win32" for Windows, "darwin" for macOS, "linux" for Linux)
   os.platform(),
 );
 ```
@@ -514,20 +521,26 @@ console.log(inspect({ a: { b: { c: {} } } }, { depth: null, colors: true }));
 ## 5.10 `process`
 
 ```js
-process.env.NODE_ENV;
-process.argv;
-process.cwd();
-process.exit(1);
-process.uptime();
-process.memoryUsage();
-process.hrtime.bigint();
+process.env.NODE_ENV; // Current environment (e.g., "development" / "production")
+process.argv; // Command-line arguments array
+process.cwd(); // Current working directory path
+process.exit(1); // Force quit with error code (0 = ok, 1 = error)
+process.uptime(); // Seconds since the app started
+process.memoryUsage(); // RAM usage in bytes
+process.hrtime.bigint(); // High-precision timer in nanoseconds
+
+// Graceful shutdown signal (Docker / kill)
 process.on("SIGTERM", () => {
-  /* graceful shutdown */
+  /* close DB & server */
 });
+
+// Unhandled async Promise error
 process.on("unhandledRejection", (err) => {
   console.error(err);
   process.exit(1);
 });
+
+// Uncaught sync error
 process.on("uncaughtException", (err) => {
   console.error(err);
   process.exit(1);
@@ -962,11 +975,9 @@ export const authenticate = (req, res, next) => {
     });
     next();
   } catch {
-    res
-      .status(401)
-      .json({
-        error: { code: "INVALID_TOKEN", message: "Invalid or expired token" },
-      });
+    res.status(401).json({
+      error: { code: "INVALID_TOKEN", message: "Invalid or expired token" },
+    });
   }
 };
 
@@ -976,11 +987,9 @@ export const requireRole =
   (req, res, next) =>
     roles.includes(req.user?.role)
       ? next()
-      : res
-          .status(403)
-          .json({
-            error: { code: "FORBIDDEN", message: "Insufficient permissions" },
-          });
+      : res.status(403).json({
+          error: { code: "FORBIDDEN", message: "Insufficient permissions" },
+        });
 
 // Validation factory (zod) — see §17
 export const validate = (schema) => (req, res, next) => {
@@ -990,11 +999,9 @@ export const validate = (schema) => (req, res, next) => {
     params: req.params,
   });
   if (!r.success)
-    return res
-      .status(422)
-      .json({
-        error: { code: "VALIDATION_ERROR", details: r.error.flatten() },
-      });
+    return res.status(422).json({
+      error: { code: "VALIDATION_ERROR", details: r.error.flatten() },
+    });
   Object.assign(req, { validated: r.data });
   next();
 };
@@ -1763,15 +1770,13 @@ export class ConflictError extends AppError {
 ```js
 // middleware/errorHandler.js
 export const notFound = (req, res) =>
-  res
-    .status(404)
-    .json({
-      success: false,
-      error: {
-        code: "ROUTE_NOT_FOUND",
-        message: `${req.method} ${req.path} not found`,
-      },
-    });
+  res.status(404).json({
+    success: false,
+    error: {
+      code: "ROUTE_NOT_FOUND",
+      message: `${req.method} ${req.path} not found`,
+    },
+  });
 
 export const errorHandler = (err, req, res, next) => {
   if (res.headersSent) return next(err);
@@ -2399,7 +2404,8 @@ export async function getProduct(id) {
   if (row)
     await redis.set(key, JSON.stringify(row), {
       EX: 300 + Math.floor(Math.random() * 60),
-    }); // jitter avoids mass expiry
+    });
+  // jitter avoids mass expiry
   else await redis.set(key, "null", { EX: 30 }); // negative caching
   return row;
 }
@@ -2858,12 +2864,10 @@ router.post("/payments", authenticate, async (req, res) => {
       { idempotencyKey: key },
     );
     await payments.setProviderRef(p.id, intent.id);
-    res
-      .status(201)
-      .json({
-        success: true,
-        data: { id: p.id, clientSecret: intent.clientSecret },
-      });
+    res.status(201).json({
+      success: true,
+      data: { id: p.id, clientSecret: intent.clientSecret },
+    });
   } catch (e) {
     if (e.code === "23505")
       return res

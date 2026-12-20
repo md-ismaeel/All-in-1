@@ -129,3 +129,22 @@ Write a one-page guide titled "Diagnosing a slow computer" and a one-page "No po
 - [ ] Create bootable media and install an OS
 - [ ] Explain the 3-2-1 backup rule and perform a restore
 - [ ] Diagnose and fix a slow PC
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| BIOS / UEFI | Basic Input/Output System / Unified Extensible Firmware Interface |
+| CPU | Central Processing Unit |
+| DP | DisplayPort |
+| HDD / SSD | Hard Disk Drive / Solid-State Drive |
+| HDMI | High-Definition Multimedia Interface |
+| LCD / LED | Liquid-Crystal Display / Light-Emitting Diode |
+| OS | Operating System |
+| POST | Power-On Self-Test |
+| PSU | Power Supply Unit |
+| RAM | Random Access Memory |
+| USB | Universal Serial Bus |
+| UPS | Uninterruptible Power Supply |
+| VGA | Video Graphics Array |
+| Wi-Fi | Common name for wireless networking based on IEEE 802.11 standards (not an acronym) |

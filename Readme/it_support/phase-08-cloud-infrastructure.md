@@ -118,3 +118,28 @@ Create a diagram (draw.io) of your EC2 setup (VPC, subnet, internet gateway, sec
 - [ ] Take a snapshot and restore from it
 - [ ] Describe Azure's equivalents
 - [ ] Cleaned up all resources and checked billing
+
+## Important abbreviations and full forms
+
+| Short form | Full form / meaning |
+|---|---|
+| AMI | Amazon Machine Image |
+| API | Application Programming Interface |
+| AWS | Amazon Web Services |
+| AZ | Availability Zone |
+| CLI | Command-Line Interface |
+| EBS | Elastic Block Store |
+| EC2 | Elastic Compute Cloud |
+| IAM | Identity and Access Management |
+| IaaS | Infrastructure as a Service |
+| IP | Internet Protocol |
+| NACL | Network Access Control List |
+| PaaS | Platform as a Service |
+| RDP | Remote Desktop Protocol |
+| RDS | Relational Database Service |
+| S3 | Simple Storage Service |
+| SaaS | Software as a Service |
+| SSH | Secure Shell |
+| VPC | Virtual Private Cloud |
+| VM | Virtual Machine |
+| VPN | Virtual Private Network |

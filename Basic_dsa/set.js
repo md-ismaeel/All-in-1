@@ -97,5 +97,13 @@ const object = {
   },
 };
 
-
 // let ans = object.
+
+const debounce = (fn, dely) => {
+  let timeOutId;
+
+  return (...args) => {
+    clearTimeout(...args);
+    timeOutId = setTimeout(() => fn(...args), dely);
+  };
+};
